@@ -109,7 +109,7 @@ ol.toc li{margin:.5em 0}ol.toc .meta{display:block}
 </tr>
 </tbody>
 </table>
-<p>Every position in the text is an example, and the answer is the next token. That is why training can use large amounts of text without anyone writing answers. pocketchat's training data has about 480 million tokens of educational text in English. Training drew pieces of it at random, and about a third of the text never fell into any piece.</p>
+<p>Every position in the text is an example, and the answer is the next token. That is why training can use large amounts of text without anyone writing answers. pocketchat's training data has about 483 million tokens of educational text in English. Training drew pieces of it at random, and about a third of the text never fell into any piece.</p>
 <p>In these texts, "hydrogen and" appears 1,021 times. The next word is oxygen in 323 of them, helium in 185 and carbon in 68. The model doesn't receive this count. It receives the pieces drawn for training, one position at a time, and the correction rule from Part 0 (section 5) is applied at each position of those pieces.</p>
 <p>A small share of the texts (0.5%) is set aside and never used for corrections. It is used to measure the model's error on texts it has never seen. If this error falls along with the error on the training texts, the model is learning patterns that hold for new texts.</p>
 <h2>4. The path of a sentence through the model</h2>
